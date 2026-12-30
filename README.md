@@ -11,7 +11,7 @@
   <a href="https://github.com/theworker02/reprise/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/theworker02/reprise/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D22.13-339933">
   <img alt="Package manager" src="https://img.shields.io/badge/pnpm-11.19.0-f69220">
-  <img alt="License" src="https://img.shields.io/badge/license-Proprietary-1f2937">
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-1f2937">
   <img alt="Safety policy" src="https://img.shields.io/badge/default-UNKNOWN%20blocks-success">
 </p>
 
@@ -282,11 +282,11 @@ The [website](website/) is a polished static product surface with a clearly labe
 
 Reprise is local-first. The shipped demo does not collect telemetry, require an account, or include credentials. Provider keys belong in runtime-only configuration and must never be committed. The detailed threat and credential models document current controls and remaining implementation work.
 
-Source is made available for evaluation in this repository but remains proprietary. No license to use, distribute, modify, or create derivative works is granted merely through repository access. See [LICENSE](LICENSE), [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md), [ACQUISITION.md](ACQUISITION.md), and [SECURITY.md](SECURITY.md).
+The MIT License permits use, modification and redistribution of this software. See [LICENSE](LICENSE), [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md), [ACQUISITION.md](ACQUISITION.md), and [SECURITY.md](SECURITY.md).
 
 ## Contributing and support
 
-This is a proprietary evaluation repository. Security disclosures are governed by [SECURITY.md](SECURITY.md); evaluation and transaction terms are described in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md) and [ACQUISITION.md](ACQUISITION.md). Do not submit confidential provider credentials or production incident data.
+Security disclosures are governed by [SECURITY.md](SECURITY.md); evaluation and transaction terms are described in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md) and [ACQUISITION.md](ACQUISITION.md). Do not submit confidential provider credentials or production incident data.
 
 ## Acquisition diligence
 
